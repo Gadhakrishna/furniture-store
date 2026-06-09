@@ -138,7 +138,7 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: url(/images/living_room.jpg);
+    background: url(./images/living_room.jpg);
     background-size: cover;
     background-position: center;
     border-radius: 20px;
